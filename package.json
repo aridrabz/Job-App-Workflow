@@ -1,0 +1,14 @@
+{
+  "name": "job-search-kit",
+  "version": "1.0.0",
+  "description": "Playwright-powered job search automation: daily scraping, application filling, and tracking",
+  "scripts": {
+    "scan": "node scan_jobs.js",
+    "apply": "node apply.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "csv-parse": "^5.5.3",
+    "csv-stringify": "^6.4.5"
+  }
+}

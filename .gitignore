@@ -1,0 +1,8 @@
+node_modules/
+my-profile/
+applicant.json
+fresh_roles_*.json
+applications.csv
+output/
+*.png
+*.log

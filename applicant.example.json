@@ -1,0 +1,25 @@
+{
+  "firstName": "Your",
+  "lastName": "Name",
+  "email": "you@example.com",
+  "phone": "07700000000",
+  "location": "London, UK",
+  "preferredAshbyLocation": "London, Greater London, England, United Kingdom",
+  "pronunciation": "",
+  "resumePath": "/absolute/path/to/your/resume.pdf",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+  "website": "",
+  "workAuth": {
+    "ukRightToWorkNow": true,
+    "visaType": "Skilled Worker",
+    "visaExpiry": "2027-01",
+    "requiresFutureSponsorship": false,
+    "requiresImmediateSponsorship": false,
+    "isUSPerson": false
+  },
+  "defaults": {
+    "skipDemographicQuestions": true,
+    "confirmPrivacyNotice": true,
+    "pronouns": ""
+  }
+}
